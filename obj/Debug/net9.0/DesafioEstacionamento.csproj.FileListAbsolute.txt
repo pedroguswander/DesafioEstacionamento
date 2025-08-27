@@ -1,0 +1,15 @@
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\bin\Debug\net9.0\DesafioEstacionamento.exe
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\bin\Debug\net9.0\DesafioEstacionamento.deps.json
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\bin\Debug\net9.0\DesafioEstacionamento.runtimeconfig.json
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\bin\Debug\net9.0\DesafioEstacionamento.dll
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\bin\Debug\net9.0\DesafioEstacionamento.pdb
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.AssemblyInfoInputs.cache
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.AssemblyInfo.cs
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.csproj.CoreCompileInputs.cache
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.sourcelink.json
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.dll
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\refint\DesafioEstacionamento.dll
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.pdb
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\DesafioEstacionamento.genruntimeconfig.cache
+C:\Users\Pedro Gusmão\Desktop\meu_desktop\DesafioEstacionamento\obj\Debug\net9.0\ref\DesafioEstacionamento.dll
